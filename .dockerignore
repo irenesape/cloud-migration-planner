@@ -1,0 +1,10 @@
+**/__pycache__
+**/.DS_Store
+**/node_modules
+frontend/app/dist
+backend/uploaded_data
+backend/results
+backend/csv_history
+*.pyc
+.git
+venv
